@@ -1,0 +1,8 @@
+{
+  "name": "Smog Saathi",
+  "description": "Urban air quality assistant for families in smoggy Indian cities with live Open-Meteo AQI, deterministic US AQI action plans, and bilingual English/Hindi Gemini guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

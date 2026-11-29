@@ -1,0 +1,26 @@
+import type { CityOption } from './types.ts';
+
+export const INDIAN_CITIES: CityOption[] = [
+  { id: 'delhi', name: 'New Delhi', nameHi: 'नई दिल्ली', state: 'Delhi NCR', lat: 28.6139, lon: 77.209 },
+  { id: 'gurugram', name: 'Gurugram', nameHi: 'गुरुग्राम', state: 'Haryana', lat: 28.4595, lon: 77.0266 },
+  { id: 'noida', name: 'Noida', nameHi: 'नोएडा', state: 'Uttar Pradesh', lat: 28.5355, lon: 77.391 },
+  { id: 'ghaziabad', name: 'Ghaziabad', nameHi: 'गाज़ियाबाद', state: 'Uttar Pradesh', lat: 28.6692, lon: 77.4538 },
+  { id: 'faridabad', name: 'Faridabad', nameHi: 'फरीदाबाद', state: 'Haryana', lat: 28.4089, lon: 77.3178 },
+  { id: 'lucknow', name: 'Lucknow', nameHi: 'लखनऊ', state: 'Uttar Pradesh', lat: 26.8467, lon: 80.9462 },
+  { id: 'kanpur', name: 'Kanpur', nameHi: 'कानपुर', state: 'Uttar Pradesh', lat: 26.4499, lon: 80.3319 },
+  { id: 'patna', name: 'Patna', nameHi: 'पटना', state: 'Bihar', lat: 25.5941, lon: 85.1376 },
+  { id: 'varanasi', name: 'Varanasi', nameHi: 'वाराणसी', state: 'Uttar Pradesh', lat: 25.3176, lon: 82.9739 },
+  { id: 'chandigarh', name: 'Chandigarh', nameHi: 'चंडीगढ़', state: 'Chandigarh', lat: 30.7333, lon: 76.7794 },
+  { id: 'jaipur', name: 'Jaipur', nameHi: 'जयपुर', state: 'Rajasthan', lat: 26.9124, lon: 75.7873 },
+  { id: 'agra', name: 'Agra', nameHi: 'आगरा', state: 'Uttar Pradesh', lat: 27.1767, lon: 78.0081 },
+  { id: 'kolkata', name: 'Kolkata', nameHi: 'कोलकाता', state: 'West Bengal', lat: 22.5726, lon: 88.3639 },
+  { id: 'mumbai', name: 'Mumbai', nameHi: 'मुंबई', state: 'Maharashtra', lat: 19.076, lon: 72.8777 },
+  { id: 'ahmedabad', name: 'Ahmedabad', nameHi: 'अहमदाबाद', state: 'Gujarat', lat: 23.0225, lon: 72.5714 },
+  { id: 'pune', name: 'Pune', nameHi: 'पुणे', state: 'Maharashtra', lat: 18.5204, lon: 73.8567 },
+  { id: 'bengaluru', name: 'Bengaluru', nameHi: 'बेंगलुरु', state: 'Karnataka', lat: 12.9716, lon: 77.5946 },
+  { id: 'hyderabad', name: 'Hyderabad', nameHi: 'हैदराबाद', state: 'Telangana', lat: 17.385, lon: 78.4867 },
+  { id: 'chennai', name: 'Chennai', nameHi: 'चेन्नई', state: 'Tamil Nadu', lat: 13.0827, lon: 80.2707 },
+  { id: 'amritsar', name: 'Amritsar', nameHi: 'अमृतसर', state: 'Punjab', lat: 31.634, lon: 74.8723 },
+  { id: 'ludhiana', name: 'Ludhiana', nameHi: 'लुधियाना', state: 'Punjab', lat: 30.901, lon: 75.8573 },
+  { id: 'bhopal', name: 'Bhopal', nameHi: 'भोपाल', state: 'Madhya Pradesh', lat: 23.2599, lon: 77.4126 },
+];
